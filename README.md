@@ -1,12 +1,12 @@
-# [Your Project Name]
+# [Weather Awareness]
 
-## What It Does
+## Collects Weather Data from the NWS API, stores selected amounts of information into a database, allows for a client to retrieve and filter through questions.
 
 [Describe what your application does in 2-3 sentences. What problem does it solve? Who is it for?]
 
-## API Used
+## Uses the National Weather Service API system
 
-[Name of the external API](https://link-to-api-docs.example.com)
+[National Weather Service API](https://api.weather.gov/)
 
 [Brief description of what data you pull from this API and why.]
 

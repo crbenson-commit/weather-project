@@ -5,7 +5,7 @@ import requests
 from requests.exceptions import RequestException
 from . import models
 from . import openmateo_service
-from .models import forecast
+from .models import Forecast
 
 def forecast_detail(request, start_time):
     try:

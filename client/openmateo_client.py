@@ -12,7 +12,7 @@ def fetch_weather_forecast(latitude, longitude, forecast_length):
         "daily": "temperature_2m_max,temperature_2m_min,weathercode",
         "timezone": "auto",
         "start_date": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
-        "end_date": end_date
+        "end_date": end_date,
     }
     
     try:

@@ -2,10 +2,11 @@ import sys
 import requests
 
 def format_forecast(forecast):
-    max_temp = forecast.get("max_daily_temperature")
+ 
+    max_temp = forecast.get("daily")["temperature_2m_max"][0]
     dates = forecast.get("daily")["time"]
-    min_temp = forecast.get("min_daily_temperature")
-    codes = forecast.get("conditions")
+    min_temp = forecast.get("daily")["temperature_2m_min"][0]
+    codes = forecast.get("daily")["weathercode"]
     latitude = forecast.get("latitude")
     longitude = forecast.get("longitude")
 
@@ -45,14 +46,13 @@ def display_summary(forecasts):
     if not forecasts:
         return
 
-    codes = [q.get("conditions", 0) for q in forecasts]
-    avg_temp = sum(q.get("min_daily_temperature")) / len(codes)
-    max_mag = max(q.get("max_daily_tempearture"))
+    avg_temp = sum(forecasts["daily"]["temperature_2m_min"]) / len(forecasts)
+    max_mag = max(forecasts["daily"]["temperature_2m_max"])
 
     print(f"\nSummary:")
     print(f"  Total:              {len(forecasts)} collected forecasts")
     print(f"  Highest Temperature:  {max_mag} C")
     print(f"  Average temperature:  {avg_temp:.1f} C")
-    print(f"  Typical WMO Codes seen:  {codes}")
+
 
     

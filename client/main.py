@@ -9,10 +9,12 @@ from weather_filter import (
     filter_by_wmocode,
     filter_by_location,
 )
-from display import(format_forecast, display_summary )
+from display import (format_forecast, 
+                    display_summary )
 
 
 def parse_args(args):
+    print(args)
     """Parse command-line arguments into an options dict.
 
     Supported flags:
@@ -62,6 +64,10 @@ def run(args=None):
             forecast_length_in = 1
         else:
             forecast_length_in = 7
+
+        if options["latitude"] is None or options["longitude"] is None:
+            print("Error: Required input of Lat and Long of Forecast location")
+            return
 
         raw_forecasts = fetch_weather_forecast( # Actually calling USGS API directly
             latitude=options["latitude"],

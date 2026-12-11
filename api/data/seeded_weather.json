@@ -1,0 +1,44 @@
+{
+ "data": [
+    {
+        "start_date": "2024-07-21T00:22",
+        "latitude": 40.7128,
+        "longitude": -74.0060,
+        "forecast_length": 7,
+        "conditions": 1,
+        "current_temperature": 75.0,
+        "max_daily_temperature": 80.0,
+        "min_daily_temperature": 70.0
+    },
+    {
+        "start_date": "2023-06-01T20:30",
+        "latitude": 34.0522,
+        "longitude": -118.2437,
+        "forecast_length": 7,
+        "conditions": 2,
+        "current_temperature": 85.0,
+        "max_daily_temperature": 90.0,
+        "min_daily_temperature": 75.0
+    },
+    {
+        "start_date": "2002-02-28T20:30",
+        "latitude": 32.0324,
+        "longitude": -108.4443,
+        "forecast_length": 7,
+        "conditions": 6,
+        "current_temperature": 65.0,
+        "max_daily_temperature": 82.0,
+        "min_daily_temperature": 44.0
+    },
+    {
+        "start_date": "2022-08-21T20:30",
+        "latitude": 35.02,
+        "longitude": -119.27,
+        "forecast_length": 7,
+        "conditions": 7,
+        "current_temperature": 85.0,
+        "max_daily_temperature": 89.3,
+        "min_daily_temperature": 45.2
+    }
+]
+}

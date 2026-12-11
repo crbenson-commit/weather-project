@@ -28,10 +28,10 @@ Your Django API server goes here. Follow the steps below to get started.
 4. **Create your app:**
 
    ```bash
-   python manage.py startapp your_app_name
+   python manage.py startapp weather_forecast
    ```
 
-5. **Register your app** by adding `"your_app_name"` to the `INSTALLED_APPS` list in `your_project_name/settings.py`.
+5. **Register your app** by adding `"weather_forecast"` to the `INSTALLED_APPS` list in `weather_api/settings.py`.
 
 6. **Verify everything works:**
 
